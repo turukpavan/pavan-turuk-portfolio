@@ -5,8 +5,8 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
     siteTitle: "Pavan Turuk | Full-Stack & Mobile Developer",
     siteDescription:
       "Full-Stack & Cross-Platform Mobile Developer with 2+ years of experience building scalable React 19 web apps, offline-first React Native mobile apps, Python (FastAPI) & Node.js APIs, and Dockerized cloud deployments.",
-    resumeUrl: "/resume/Pavan_Turuk_Resume.pdf",
-    resumeFileName: "Pavan_Turuk_Resume.pdf",
+    resumeUrl: "/resume/Pavan%20Turuk%20-%20Resume.pdf",
+    resumeFileName: "Pavan Turuk - Resume.pdf",
   },
   navigation: {
     brandLogoText: "pavan",
